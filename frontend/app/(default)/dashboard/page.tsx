@@ -7,7 +7,7 @@ export default async function DashboardPage() {
     <>
       <PageHeader
         title="Dashboard"
-        description="A real-time overview of pest and disease detections."
+        description="A real-time overview of machine insights"
       >
       </PageHeader>
       <div className="mt-8">

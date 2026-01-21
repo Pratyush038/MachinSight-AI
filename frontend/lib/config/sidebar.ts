@@ -18,16 +18,6 @@ const sidebarConfig: SidebarConfig = {
           description: "Overview and statistics"
         },
         {
-          title: "Chat",
-          href: "/chat",
-          icon: Icons.messageCircle
-        },
-        {
-          title: "Voice Assistant",
-          href: "/voice-assistant",
-          icon: Icons.mic
-        },
-        {
           title: "FL Experiments",
           href: "/fl-experiments",
           icon: Icons.activity,
