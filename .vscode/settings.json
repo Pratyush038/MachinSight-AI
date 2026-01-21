@@ -1,0 +1,10 @@
+{
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/backend/FL_based_IndustrialMaintenance",
+        "${workspaceFolder}/fl_core"
+    ],
+    "python.autoComplete.extraPaths": [
+        "${workspaceFolder}/backend/FL_based_IndustrialMaintenance",
+        "${workspaceFolder}/fl_core"
+    ]
+}
